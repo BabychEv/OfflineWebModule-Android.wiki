@@ -45,5 +45,5 @@ Just add all Your assets files for first app start.
 
 **Example:**
 Just add:
-OfflineModuleBilder.startWebModule(this, "Your URL here");
+OfflineModuleBilder.startWebModule(Context, "Your URL here");
 

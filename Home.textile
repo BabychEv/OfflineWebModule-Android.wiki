@@ -14,6 +14,14 @@ dependencies {
     ...
     implementation 'com.github.BabychEv:OfflineWebModule-Android:0.1.+'
 }</code></pre>
+<pre><code>android {
+    defaultConfig {...}
+    compileOptions {
+        sourceCompatibility JavaVersion.VERSION_1_8
+        targetCompatibility JavaVersion.VERSION_1_8
+    }
+    buildTypes {...}
+}</code></pre>
 ***
 
 **Manifest:** 

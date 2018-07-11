@@ -17,6 +17,7 @@ dependencies {
 ***
 
 **Manifest:** 
+
 _Pepmissions_
 1. "android.permission.INTERNET"
 2. "android.permission.ACCESS_NETWORK_STATE"
@@ -24,8 +25,9 @@ _Pepmissions_
 4. "android.permission.READ_EXTERNAL_STORAGE"
 
 _Activity_
-Add:
- android:name="com.webmodule.offlinemodule.FullscreenActivity"
+
+Add:       
+ android:name="com.webmodule.offlinemodule.FullscreenActivity"       
  android:theme="@style/AppTheme.NoActionBar"
 ***
 

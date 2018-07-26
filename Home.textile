@@ -1,29 +1,5 @@
 **Web module**
 
-_How to use it?_
-
-**Gradle:**
-<pre><code>allprojects {
-    repositories {
-        ...
-        maven { url 'https://jitpack.io' }
-    }
-}</code></pre>
-<pre><code>
-dependencies {
-    ...
-    implementation 'com.github.BabychEv:OfflineWebModule-Android:0.1.+'
-}</code></pre>
-<pre><code>android {
-    defaultConfig {...}
-    compileOptions {
-        sourceCompatibility JavaVersion.VERSION_1_8
-        targetCompatibility JavaVersion.VERSION_1_8
-    }
-    buildTypes {...}
-}</code></pre>
-***
-
 **Manifest:** 
 
 _Pepmissions_
@@ -44,6 +20,17 @@ Just add all Your assets files for first app start.
 ***
 
 **Example:**
-Just add:
-OfflineModuleBilder.startWebModule(Context, "Your URL here");
+1) Старт WebView.
+OfflineWebModule.startWebModule(String initialUrl);
+initialUrl - посилання на новий код для index.html файла. В посиланні потрібно замінити код/№ варіанту на "id".
+**Note: всі посилання на ресурси сторінки мають бути прописані в index.html.**
+EventEmitter - може повертати наступні результати:
+- івент "web_module_click_event" з назвою елемнту на котрий натиснув користувач з ключем "web_click_key";
+- івент "print_mode_event", ключ "print_mode_key" варіанти "Wi-Fi direct" або "Bluetooth direct" - обраний тип коннекту до принтера;
+- івент "update_admin_settings_event", ключ "update_admin_settings_key" варіанти "Click" - в адмін панелі натиснули "Update".
+
+2) Закрити WebView.
+OfflineWebModule.onBackPressed()
+
+3) Метод робить запит GET на необхідний URL з Token-ом й збереже результат відповіді локально на девайсі під ключем KEY
 

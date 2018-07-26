@@ -1,4 +1,4 @@
-**Web module**
+**OfflineWebModule**
 
 **Manifest:** 
 
@@ -11,8 +11,7 @@ _Pepmissions_
 _Activity_
 
 Add:       
- android:name="com.webmodule.offlinemodule.FullscreenActivity"       
- android:theme="@style/AppTheme.NoActionBar"
+ android:name="... .activity.FullscreenActivity"  
 ***
 
 **Assets:**
@@ -33,4 +32,9 @@ EventEmitter - може повертати наступні результати
 OfflineWebModule.onBackPressed()
 
 3) Метод робить запит GET на необхідний URL з Token-ом й збереже результат відповіді локально на девайсі під ключем KEY
+OfflineWebModule.downloadFrom(String requestUrl, String token, String preferencesKey)
+EventEmitter - може повертати наступні результати:
+- івент "download_from_result_event", ключ "download_from_result_key", варіанти результату "success", "loading error", "saving error";
 
+**SharedPreferencesModule**
+Записати данні локально на пристрій

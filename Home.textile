@@ -38,3 +38,16 @@ EventEmitter - може повертати наступні результати
 
 **SharedPreferencesModule**
 Записати данні локально на пристрій
+SharedPreferencesModule.savePreferences(String key, String value) де key-ключ за яким потрібно звертатись для доступу до даних, value - дані.
+EventEmitter - може повертати наступні результати:
+- івент "com.saredpreferences.module.EVENT", ключ "shared_preferences_result" варіанти результатів "Done" або "Error";
+
+Отримати дані
+SharedPreferencesModule.getPreferences(String key) де key-ключ за яким були збережені дані.
+EventEmitter - може повертати наступні результати:
+- івент "com.saredpreferences.module.EVENT", ключ "shared_preferences_result" варіанти результатів "дані, що були збережені під ключем - key" або "Error";
+
+Очистити дані
+SharedPreferencesModule.resetPreferences(String key) де key-ключ даних, що будуть затерті.
+EventEmitter - може повертати наступні результати:
+- івент "com.saredpreferences.module.EVENT", ключ "shared_preferences_result" варіанти результатів "Done" або "Error";
